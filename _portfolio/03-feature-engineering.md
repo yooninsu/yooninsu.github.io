@@ -7,6 +7,9 @@ toc: true
 toc_sticky: true
 ---
 
+> **Early-phase write-up (2025 – early 2026).** The numbers below come from the first evaluation setup. Later re-validation found site and sensor-lot confounding and lowered them, and a self-supervised encoder has since overtaken these hand-built features; see [Self-Supervised Spectral Encoder](/portfolio/04-dl-vs-classical/).
+{: .notice--warning}
+
 ## Overview
 
 Designed a **domain-informed feature engineering** strategy that outperformed all deep learning approaches on spectral cancer classification. By combining physics-based spectral analysis with clinical metadata, achieved the best 7-cancer Type ID performance (F1 0.914).

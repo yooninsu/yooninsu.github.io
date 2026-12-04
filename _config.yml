@@ -19,9 +19,9 @@ locale                   : "en-US"
 rtl                      :
 title                    : "Insu Yoon"
 title_separator          : "|"
-subtitle                 : "ML Engineer | Biomedical AI"
+subtitle                 : "Data & AI Engineer | Biomedical AI"
 name                     : "Insu Yoon"
-description              : "ML Engineer specializing in Biomedical AI — building end-to-end pipelines from clinical data to production models."
+description              : "Data & AI engineer building a urine-based multi-cancer detection system end to end: multi-site data platform, self-supervised spectral models, rigorous validation, and clinical software."
 url                      : "https://yooninsu.github.io"
 baseurl                  :
 repository               : "yooninsu/yooninsu.github.io"
@@ -115,7 +115,7 @@ analytics:
 author:
   name             : "Insu Yoon"
   avatar           : "/assets/images/bio-photo.jpg"
-  bio              : "ML Engineer specializing in Biomedical AI"
+  bio              : "Data & AI Engineer — data pipelines, self-supervised spectral models, clinical ML validation"
   location         : "Seoul, South Korea"
   email            : "yooninsu1201@gmail.com"
   links:

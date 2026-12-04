@@ -1,58 +1,50 @@
 ---
-title: "Why Logistic Regression Beat Transformers"
-excerpt: "Systematic comparison of 6 model architectures on spectral data — evidence-based model selection over hype"
+title: "Self-Supervised Spectral Encoder"
+excerpt: "Masked-reconstruction pretraining on point-level SERS spectra — what it adds, what doesn't help, and how I tested it"
 header:
   teaser: /assets/images/portfolio-model-comparison.png
 toc: true
 toc_sticky: true
 ---
 
-## Overview
+## Background
 
-Conducted a rigorous comparison of **classical ML vs. deep learning** for cancer-type classification from SERS spectra. The conclusion: a well-designed Logistic Regression with domain features outperformed every deep learning architecture tested.
+Early in the project, deep learning lost. End-to-end CNNs, a Transformer, and a SimCLR-style contrastive model all trailed a regularized logistic regression on hand-built spectral features. I wrote that up as "evidence-based model selection".
 
-This is not an argument against deep learning — it's an argument for **evidence-based model selection**.
+That conclusion held for *those* models on *that* setup. What changed it was not a bigger network but a different way of learning the representation.
 
-## Models Tested
+## Approach
 
-| Model | Architecture | Type ID F1 | Detection AUC |
-|-------|-------------|-----------|---------------|
-| **LR + 3-view + clinical** | **Linear + L2** | **0.914** | **0.966** |
-| Stacking Ensemble | LR + RF + XGB | 0.877 | 0.980 |
-| Simple Average Ensemble | LR + RF + XGB | 0.873 | 0.981 |
-| Contrastive Learning | SimCLR-style | 0.666 | 0.952 |
-| Transformer | Self-attention | 0.654 | 0.948 |
-| SERS-Net (Custom CNN) | 1D CNN | 0.650 | 0.987 |
-| ResNet-1D | Residual blocks | 0.540–0.700 | 0.960 |
+- **Encoder**: ResNet18-1D on single-point spectra (each sample has many measurement points)
+- **Pretraining**: masked reconstruction (contiguous blocks of each spectrum hidden and reconstructed), **no cancer labels**
+- **Data**: training-fold points plus an out-of-cohort pool of spectra that never enter evaluation; re-pretrained for every seed × fold so test samples are never seen
+- **Use**: encoder frozen → feature vector per point → averaged per sample → simple linear classifier
 
-## Analysis
+## What It Adds
 
-### Why Detection AUC Was Similar
-Cancer vs. normal is a **binary task** with strong signal. Even raw spectra in a simple model achieve AUC > 0.95. The signal is strong enough that architecture doesn't matter much.
+Evaluated with multi-seed, patient-level cross-validation and paired comparisons on identical splits.
 
-### Why Type ID Diverged
-7-way cancer classification requires **fine-grained discrimination** between similar spectral patterns. This is where:
-- **Feature engineering** provides explicit discriminative information (peak positions, derivative shapes)
-- **Deep learning** struggles with N ≈ 1,700 — insufficient data to learn these patterns from scratch
-- **Regularized linear models** generalize better in this high-dimensional, low-sample regime
+- **Same classifier, different input**: swapping the mean spectrum for SSL features improves cancer detection consistently across every seed, with the largest gain in early-stage pancreatic cancer
+- **Replaces the ensemble**: a few learners on SSL features match a stacking ensemble that also used derivative and peak-table views, so the stack was dropped
+- **Robustness to sensor lot**: under leave-one-sensor-lot-out evaluation the frozen pretrained encoder beats the same network trained from raw input, for both detection and cancer-type classification
 
-### SERS-Net Paradox
-The custom CNN achieved the **highest Detection AUC (0.987)** but the **lowest Type ID F1 (0.650)**:
-- Learned strong cancer-vs-normal representations
-- Failed to differentiate between cancer subtypes
-- Classic overfitting to the easier binary task
+## What Did Not Help
 
-## When to Choose What
+Rules were fixed before each run, including a project-wide practical-difference floor before any gain is claimed.
 
-| Scenario | Recommended Approach |
-|----------|---------------------|
-| Strong domain knowledge + small data | Classical ML + feature engineering |
-| Weak domain knowledge + large data | Deep learning |
-| Binary detection (strong signal) | Either works |
-| Fine-grained multi-class | Domain features critical |
-| Need interpretability | Classical ML |
-| Time series / sequential | Consider DL |
+- **Bigger encoder**: 2× deeper (ResNet34-style) or 2× wider: no meaningful change. Capacity is not the bottleneck.
+- **ResNet decoder for reconstruction**: consistently worse features. A decoder that can copy detail from skip-level feature maps leaves less for the pooled vector to carry.
+- **On top of the frozen encoder**: MLP head, full fine-tuning, and point-level attention pooling: no gain over the linear head.
+- **Larger pretraining pool** (re-measurements, QC-rejected spectra): no difference in a pilot.
 
-## Takeaway
+## How I Work on This
 
-> "Use the right tool for the job" sounds obvious, but in practice, many biomedical ML papers default to deep learning without comparing against well-designed classical baselines. Our systematic comparison shows that **domain expertise encoded as features** is a more sample-efficient inductive bias than neural network architecture for spectral classification at this data scale.
+- Every experiment is pre-registered (reservation → protocol commit → run) and logged to a database registry
+- An independent audit pass re-checks every number against output files; when it finds an overclaim, the correction is appended rather than the original edited
+- Comparisons report per-seed paired differences, not just a pooled confidence interval
+
+## Next
+
+Separating measurement state (lot, day, device) from sample content inside the encoder, so the representation is less sensitive to how a spectrum was measured.
+
+`PyTorch` `ResNet-1D` `self-supervised learning` `masked reconstruction` `scikit-learn` `PostgreSQL`

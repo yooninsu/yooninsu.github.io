@@ -2,7 +2,11 @@
 main:
   - title: "About"
     url: /about/
-  - title: "Portfolio"
+  - title: "Research"
     url: /portfolio/
-  - title: "Blog"
-    url: /year-archive/
+  - title: "Publications"
+    url: /publications/
+  - title: "CV"
+    url: /cv/
+  - title: "Notes"
+    url: /notes/

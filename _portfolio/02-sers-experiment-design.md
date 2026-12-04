@@ -7,6 +7,9 @@ toc: true
 toc_sticky: true
 ---
 
+> **Early-phase write-up (2025 – early 2026).** The numbers below come from the first evaluation setup. Later re-validation found site and sensor-lot confounding and lowered them; see [Multi-Cancer Detection](/portfolio/01-sers-cancer-screening/) for current results and [Self-Supervised Spectral Encoder](/portfolio/04-dl-vs-classical/) for the current model.
+{: .notice--warning}
+
 ## Overview
 
 Designed and executed a **systematic experimentation framework** for evaluating ML models on biomedical spectral data. Over 40 experiment phases and 90+ individual runs, each with controlled variables and reproducible configurations.
