@@ -114,10 +114,8 @@ analytics:
 # Site Author
 author:
   name             : "Insu Yoon"
-  avatar           : "/assets/images/bio-photo.jpg"
   bio              : "Data & AI Engineer — data pipelines, self-supervised spectral models, clinical ML validation"
   location         : "Seoul, South Korea"
-  email            : "yooninsu1201@gmail.com"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
