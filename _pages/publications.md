@@ -11,6 +11,9 @@ toc_sticky: true
 - **Korean Cancer Association 2026** — "AI-assisted SERS analysis of urinary metabolites for non-invasive early cancer detection" · H. Choi, **I. Yoon**, E. H. Koh, C. Eum, G. Ryu, E. B. Lee, J. Kim · **Best Poster Award**
 - **Korean BioChip Society 2026** — "AI Integrated SERS Biosensor Platform for Non-invasive Multi-Cancer Detection via Label-free Urinary Metabolite Analysis" · C. Eum, E. H. Koh, G. Ryu, **I. Yoon**, H. Choi, E. B. Lee, J. Kim
 
+[![AACR-KCA Joint Conference 2026 poster: Urine-Based Multicancer Detection Using an AI-Integrated Label-Free SERS Biosensor](/assets/images/aacr-kca-2026-poster-thumb.jpg){: width="320"}](/assets/images/aacr-kca-2026-poster.jpg)  
+*AACR-KCA Joint Conference 2026 poster. Click to view full size.*
+
 ## Other Contributions
 
 Data analysis, figures, and presentation for SOLUM Healthcare SERS-AI work:
