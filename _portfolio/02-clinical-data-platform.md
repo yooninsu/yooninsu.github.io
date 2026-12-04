@@ -1,36 +1,41 @@
 ---
 title: "Multi-Site Clinical & Spectral Data Platform"
-excerpt: "Standardized clinical data from 9 institutions, automated device-to-NAS/DB ingestion, and full provenance from measurement to prediction"
+excerpt: "Hash-verified path from instrument PC to clinical database: 809,678 files ingested, 221,479 spectra loaded, every row traceable to its source file"
 toc: true
 toc_sticky: true
 ---
 
 ## Problem
 
-Each hospital and cohort sent clinical information in its own format. Spectra moved from the measurement PCs on USB drives, so there was no reliable record of where a file came from or whether it had been changed. Without that, no model result could be traced back to the measurement behind it.
+Each hospital and cohort sent clinical information in its own format. Spectra moved from the instrument PCs on USB drives, so there was no reliable record of where a file came from or whether it had been changed. Without that, no model result could be traced back to the measurement behind it.
 
-## What I Built
+## Ingestion: instrument PC → ingest server
 
-### Common schema
-- Normalized clinical data from 9 institutions into standard features in one PostgreSQL schema: demographics, lab values, tumor markers, medical history
-- Structured measurement metadata: sample ID, measurement date, operator, instrument, sensor lot, site code, QC status
-- Linked every spectrum to its patient's clinical record at the patient level
+- Instrument PCs upload to an ingest server that SHA-256-hashes every file on receipt and records it in a ledger
+- Oct–Dec 2026: **809,678 files / 36.8 GB** from 3 instrument PCs
+- **6,611** identical re-uploads recognized and not stored twice
+- **87** re-uploads with an existing name but different content refused instead of overwriting the original
 
-### Automated ingestion
-- Pipeline from measurement PCs → server → NAS and database, replacing manual USB transfer
-- Per-file hashes recorded at ingestion, so every raw file can be traced and checked for changes
+## Loading: ledger → PostgreSQL
 
-### Storage and access
-- Introduced an analysis server and NAS: original and backup copies kept separately, encrypted storage
-- Storage-only network separation and SSH-based access control
+- Clinical database of **221,479 spectra from 3,100 subjects**, with clinical data from 9 institutions normalized into one schema (demographics, lab values, tumor markers, history) and measurement metadata (date, operator, instrument, sensor lot, site, QC status)
+- Gated loaders: plan → dry-run with count verification and rollback → commit
+- Every spectrum row must carry its source file's SHA-256; all **172,894** Thermo spectra hash-match a file in the NAS ledger
+- Byte-identity checks found duplicated files in historical data: **110** repeated replicate pairs removed, and two samples identical at the source flagged invalid
 
-### Data for collaborators
-- Prepared datasets and evaluation designs for external research groups, including held-out measurement days and sensor lots so their results are not inflated by measurement conditions
+## Storage and access
+
+- Storage on a separate network, SSH-based access control
+- Original and backup copies kept separately, backups encrypted
+
+## Data for collaborators
+
+- Datasets and evaluation designs for external research groups, with held-out measurement days and sensor lots so their results are not inflated by measurement conditions
 
 ## Outcome
 
-- Manual file transfer removed; every file kept in two places, so a single failure no longer loses data
+- Manual USB transfer removed; a changed or duplicated file can no longer slip in silently
 - Meets data-integrity requirements for digital GMP
-- For any prediction, we can answer who measured the sample, when, on which instrument, with which sensor lot. This is what made the later root-cause work on sensor lots possible ([Multi-Cancer Detection](/portfolio/01-sers-cancer-screening/)).
+- For any prediction, we can answer who measured the sample, when, on which instrument, with which sensor lot. This is what made the root-cause work on sensor lots possible ([Multi-Cancer Detection](/portfolio/01-sers-cancer-screening/)).
 
-`PostgreSQL` `SQL` `Python` `NAS` `SSH` `data provenance` `dGMP`
+`PostgreSQL` `SQL` `Python` `SHA-256` `NAS` `SSH` `data provenance` `dGMP`

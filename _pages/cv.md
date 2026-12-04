@@ -15,8 +15,10 @@ Data & AI engineer in biomedical AI. Multi-site clinical data platforms, spectra
 Urine SERS-based multi-cancer detection: data platform, models, validation, and the clinical software they ship in.
 
 **Data platform**
-- Standardized clinical data from 9 institutions into a common PostgreSQL schema; structured measurement metadata (sample, date, operator, instrument, sensor lot, site, QC)
-- Automated measurement PC → NAS/DB ingestion with per-file hashes; analysis server, separated backups, encryption, storage network separation, SSH access control
+- Built the measurement-data path: instrument PCs upload to an ingest server that SHA-256-hashes every file on receipt and records it in a ledger (Oct–Dec 2026: 809,678 files / 36.8 GB from 3 instrument PCs; 6,611 identical re-uploads not stored twice; 87 same-name, different-content re-uploads refused instead of overwriting)
+- Loaded a PostgreSQL clinical database (221,479 spectra, 3,100 subjects, 9 institutions) through gated loaders (plan → dry-run with count verification and rollback → commit); every spectrum row carries its source file's SHA-256, and all 172,894 Thermo spectra hash-match the NAS ledger
+- Byte-identity checks on historical data: 110 repeated replicate pairs removed, two source-identical samples flagged invalid
+- Separate storage network, SSH access control, separated and encrypted backups
 - Datasets and evaluation designs (held-out measurement days and lots) for external research groups
 
 **Modeling & validation**
