@@ -26,11 +26,11 @@ Day to day I sit between research, software development, and regulatory work. I 
 ### SOLUM Healthcare — AI Engineer (R&BD) · 2026.01 – present
 Urine SERS-based multi-cancer detection AI, from data platform to clinical software.
 - Multi-site data platform: clinical + spectral data from 9 institutions in a common PostgreSQL schema, automated ingestion with hash-based provenance, backup and network separation
-- Found that the main driver of spectral variation was the sensor strip lot rather than the patient, designed reference-sample calibration experiments and QC rules (patent filed)
+- Found that the main driver of spectral variation was the sensor strip lot rather than the patient, designed reference-sample calibration experiments and QC rules
 - Diagnosed and recovered a model that collapsed after a manufacturing process change, and gave the evidence for the go decision
 - Standard-material-based preprocessing checks: fixed a smoothing setting that distorted peaks and substantially reduced the measurements needed per sample
 - Self-supervised spectral encoder now behind the main detection score (details on the [Research](/portfolio/) page)
-- Co-inventor on an AI cancer-diagnosis patent; posters at AACR 2026 and the Korean Cancer Association (Best Poster Award)
+- Co-inventor on a pending AI cancer-diagnosis patent application; posters at AACR 2026 and the Korean Cancer Association (Best Poster Award)
 
 ### National Cancer Center (Korea) — Researcher / Data Scientist · 2024.09 – 2025.12
 - Led a Vision Transformer model for multiplex IHC image analysis (with Akoya Biosciences)

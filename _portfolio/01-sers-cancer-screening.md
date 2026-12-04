@@ -24,7 +24,7 @@ Clinical and spectral data from 9 institutions in one schema, with automated ing
 Early internal tests looked excellent. Before trusting them I asked what the model was actually using.
 
 - **Site confounding**: diagnosis labels overlapped with collection site, so a model could score well by recognizing the hospital. Validation moved to new-site prospective samples and site-matched comparisons.
-- **Sensor lot**: re-analysis showed the main source of spectral variation was the sensor strip lot, not the patient, even after accounting for age, BMI, urinalysis, collection year, and storage time. I designed reference-sample calibration experiments and QC rules (patent filed).
+- **Sensor lot**: re-analysis showed the main source of spectral variation was the sensor strip lot, not the patient, even after accounting for age, BMI, urinalysis, collection year, and storage time. I designed reference-sample calibration experiments and QC rules.
 - **Preprocessing**: standard materials with known peaks (polystyrene, silicon) showed that a smoothing setting was distorting peak shapes. Fixing it also reduced the measurements needed per sample.
 - **Process change**: after a reagent change in strip manufacturing, performance collapsed. Same-sample before/after measurements located the shift; retraining restored it and supported the go decision.
 

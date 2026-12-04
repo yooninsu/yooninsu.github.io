@@ -14,9 +14,9 @@ toc_sticky: true
 - **IASGO 2026** — poster analysis and figures
 - **AACR Korea Night 2026** — research presentation
 
-## Patents
+## Patent Applications
 
-- AI-based cancer diagnosis method — co-inventor, filed 2026 (SOLUM Healthcare)
+- AI-based cancer diagnosis method — co-inventor · filed 2026, pending (SOLUM Healthcare). Details will be added once the application is published.
 
 ## Peer-reviewed
 
