@@ -25,8 +25,11 @@ Each hospital and cohort sent clinical information in its own format. Spectra mo
 
 ## Storage and access
 
-- Storage on a separate network, SSH-based access control
-- Original and backup copies kept separately, backups encrypted
+- Storage on its own network, separated from the internet and office networks; external vulnerability assessment with findings remediated or formally risk-accepted
+- Instrument PCs upload over SFTP with SSH key authentication only (password and root login disabled); each account can connect only from its assigned PC
+- Upload accounts can only upload: SFTP-only, confined to their own folder, no shell or port forwarding
+- Ingest and backup scripts readable only by root; raw data read through a fixed read-only container, not directly
+- Automated daily database backup to the NAS
 
 ## Data for collaborators
 
@@ -35,7 +38,7 @@ Each hospital and cohort sent clinical information in its own format. Spectra mo
 ## Outcome
 
 - Manual USB transfer removed; a changed or duplicated file can no longer slip in silently
-- Meets data-integrity requirements for digital GMP
+- Built to the data-integrity expectations of digital GMP
 - For any prediction, we can answer who measured the sample, when, on which instrument, with which sensor lot. This is what made the root-cause work on sensor lots possible ([Multi-Cancer Detection](/portfolio/01-sers-cancer-screening/)).
 
 `PostgreSQL` `SQL` `Python` `SHA-256` `NAS` `SSH` `data provenance` `dGMP`

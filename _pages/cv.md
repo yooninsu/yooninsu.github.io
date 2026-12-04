@@ -18,7 +18,7 @@ Urine SERS-based multi-cancer detection: data platform, models, validation, and 
 - Built the measurement-data path: instrument PCs upload to an ingest server that SHA-256-hashes every file on receipt and records it in a ledger (Oct–Dec 2026: 809,678 files / 36.8 GB from 3 instrument PCs; 6,611 identical re-uploads not stored twice; 87 same-name, different-content re-uploads refused instead of overwriting)
 - Loaded a PostgreSQL clinical database (221,479 spectra, 3,100 subjects, 9 institutions) through gated loaders (plan → dry-run with count verification and rollback → commit); every spectrum row carries its source file's SHA-256, and all 172,894 Thermo spectra hash-match the NAS ledger
 - Byte-identity checks on historical data: 110 repeated replicate pairs removed, two source-identical samples flagged invalid
-- Separate storage network, SSH access control, separated and encrypted backups
+- Storage on its own network; SFTP uploads with SSH key-only authentication, per-PC account pinning, upload-only chrooted accounts; automated daily database backup
 - Datasets and evaluation designs (held-out measurement days and lots) for external research groups
 
 **Modeling & validation**
