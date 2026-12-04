@@ -1,10 +1,9 @@
 ---
-title: "Portfolio"
+title: "Research"
 permalink: /portfolio/
 collection: portfolio
 layout: collection
-entries_layout: grid
-classes: wide
+entries_layout: list
 ---
 
-Selected projects showcasing end-to-end ML pipeline development, systematic experimentation, and domain-informed modeling for biomedical applications.
+Current work on urine SERS-based multi-cancer detection at SOLUM Healthcare: the end-to-end system, and the self-supervised encoder behind its detection score.
