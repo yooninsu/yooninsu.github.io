@@ -41,7 +41,7 @@ Urine SERS-based multi-cancer detection AI, from data platform to clinical softw
 
 ## Certifications
 
-Big Data Analysis Engineer (빅데이터분석기사) · SQLD · ADsP · TOEIC 915 · OPIc IH
+Big Data Analysis Engineer (빅데이터분석기사) · SQLD · ADsP
 
 ## Contact
 

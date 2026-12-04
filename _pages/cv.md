@@ -52,6 +52,5 @@ Urine SERS-based multi-cancer detection AI: data platform, modeling, validation,
 - Project Award, POSCO AI·Big Data Academy (2024.07)
 - Grand Prize, Seoul Big Data Campus Competition (2023.11)
 - Big Data Analysis Engineer (2023.12) · ADsP (2023.12) · SQLD (2024.09)
-- TOEIC 915 (2024.02) · OPIc IH (2024.03)
 
 See [Publications](/publications/) for posters and patents.

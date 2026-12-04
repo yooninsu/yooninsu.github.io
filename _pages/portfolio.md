@@ -6,4 +6,4 @@ layout: collection
 entries_layout: list
 ---
 
-Current work on urine SERS-based multi-cancer detection at SOLUM Healthcare: the end-to-end system, and the self-supervised encoder behind its detection score.
+Urine SERS-based multi-cancer detection at SOLUM Healthcare, end to end: the system and its validation, the data platform under it, the clinical software it ships in, and the self-supervised encoder behind its detection score.

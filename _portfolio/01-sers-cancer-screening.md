@@ -17,12 +17,7 @@ An AI system that detects cancer, and estimates cancer type, from Surface-Enhanc
 
 ## Data Platform
 
-Hospitals sent clinical information in different formats, and spectra moved between machines on USB drives with no record of origin.
-
-- Standardized clinical variables (demographics, labs, tumor markers, history) into one PostgreSQL schema
-- Structured measurement metadata: sample ID, date, operator, instrument, sensor lot, site, QC status, linked per patient
-- Automated device → NAS/DB ingestion with per-file hashes for provenance, backup and network separation
-- Result: anyone can trace which device, lot, and day produced a given prediction
+Clinical and spectral data from 9 institutions in one schema, with automated ingestion and per-file provenance. See [Multi-Site Clinical & Spectral Data Platform](/portfolio/02-clinical-data-platform/).
 
 ## Where the Performance Came From
 
@@ -45,10 +40,7 @@ The current detection score uses a self-supervised spectral encoder. See [Self-S
 
 ## Clinical Software
 
-- On-premise analysis application and clinical reading UI (final report, batch testing, QC aligned with the AI pipeline)
-- pytest, GitHub Actions, Playwright, Windows installer tests; requirement-to-test traceability
-- IEC 62304 / 62366-1 documentation; medical-device cybersecurity (DB encryption, access control, audit trail)
-- Change-request-based development and review with an overseas development team
+The model ships inside an on-premise analysis app and a clinical reading app built as medical device software. See [Clinical Analysis App](/portfolio/03-clinical-software/).
 
 ## Stack
 
