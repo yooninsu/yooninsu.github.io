@@ -7,9 +7,11 @@ toc_sticky: true
 
 ## Who I Am
 
-I'm **Insu Yoon**, a Data & AI engineer working on biomedical AI. At SOLUM Healthcare I build a urine-based multi-cancer detection system end to end: the multi-site data platform, the models, the validation, and the software that clinicians use.
+I came to biomedical AI through statistics. My degree at the University of Toronto trained me to ask how data was collected before asking what a model can do with it, and that habit has shaped every job since.
 
-What I care about most is **knowing where a model's performance comes from**. Several of my most useful results were not new models but findings that an impressive number was coming from the wrong place (collection site, sensor lot, a preprocessing step) and changing the evaluation so it could not happen again.
+At the National Cancer Center I worked across very different data: pathology images, records from about 150,000 cancer patients, and microbiome and metabolome profiles. At SOLUM Healthcare I moved from analysis to building a product: a cancer test that has to work on new hospitals, new sensor lots, and new days, and has to pass medical-device regulation.
+
+Day to day I sit between research, software development, and regulatory work. I run the regular SERS-AI meetings, turn experimental findings into requirements and QC rules, and review the code that ships them. I'm happiest when an analysis changes how something is measured or built, not just how it is reported.
 
 ## What I Work On
 
