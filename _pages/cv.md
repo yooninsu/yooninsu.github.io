@@ -43,7 +43,7 @@ Urine SERS-based multi-cancer detection: data platform, models, validation, and 
 - QC and reporting automation design with Microsoft Lists, Power Automate, Power BI, Copilot Studio
 
 **Research output**
-- Co-inventor on a pending patent application (AI-based cancer diagnosis): restructured the invention portfolio, drafted embodiments, reviewed claims
+- Co-inventor on 9 Korean patent applications filed Oct–Dec 2026 (AI analysis of urine SERS spectra for cancer detection): restructured the invention portfolio, drafted embodiments, reviewed claims
 - Co-author on posters at AACR Annual Meeting 2026, AACR-KCA Joint Conference 2026, Korean Cancer Association (Best Poster Award) and Korean BioChip Society; analysis and figures for IASGO 2026; research presentation at AACR Korea Night 2026
 - Clinical data analysis for a manuscript with a university lab
 
@@ -94,4 +94,4 @@ Urine SERS-based multi-cancer detection: data platform, models, validation, and 
 - Grand Prize, Seoul Big Data Campus Competition (2023.11)
 - SQLD (2024.09) · Big Data Analysis Engineer (2023.12) · ADsP (2023.12)
 
-See [Publications](/publications/) for posters, patent application, and press.
+See [Publications](/publications/) for posters, patent applications, and press.

@@ -34,7 +34,7 @@ Data analysis, figures, and presentation for SOLUM Healthcare SERS-AI work:
 
 ## Patent Applications
 
-- AI-based cancer diagnosis method — co-inventor · filed 2026, pending (SOLUM Healthcare). Details will be added once the application is published.
+- **9 Korean patent applications** (SOLUM Healthcare) — co-inventor · filed Oct–Dec 2026, examination requested, not yet published. They cover AI analysis of urine SERS spectra for cancer detection, from spectral quality control and measurement-noise estimation to cancer-risk estimation, interpretation reports and recurrence monitoring. Titles and application numbers will be listed once the applications are published.
 
 ## Peer-reviewed
 

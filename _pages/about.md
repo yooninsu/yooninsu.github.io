@@ -30,7 +30,7 @@ Urine SERS-based multi-cancer detection AI, from data platform to clinical softw
 - Diagnosed and recovered a model that collapsed after a manufacturing process change, and gave the evidence for the go decision
 - Standard-material-based preprocessing checks: fixed a smoothing setting that distorted peaks and substantially reduced the measurements needed per sample
 - Self-supervised spectral encoder now behind the main detection score (details on the [Research](/portfolio/) page)
-- Co-inventor on a pending AI cancer-diagnosis patent application; posters at AACR 2026 and the Korean Cancer Association (Best Poster Award)
+- Co-inventor on 9 pending Korean patent applications for AI cancer diagnosis; posters at AACR 2026 and the Korean Cancer Association (Best Poster Award)
 
 ### National Cancer Center (Korea) — Researcher / Data Scientist · 2024.09 – 2025.12
 - Led a Vision Transformer model for multiplex IHC image analysis (with Akoya Biosciences)
