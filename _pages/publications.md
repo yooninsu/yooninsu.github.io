@@ -12,8 +12,11 @@ toc_sticky: true
 - **AACR Annual Meeting 2026** — "Innovative label-free and non-invasive urinary metabolite analysis integrating AI and SERS technology for cancer detection: A retrospective clinical study involving five cancer types" · J. Kim, **I. Yoon**, H. Choi, E. H. Koh, G. Ryu, C. Eum, E. B. Lee, S. Y. Song (authors as on the presented poster) · [Abstract #2532, *Cancer Research* 86(7_Supplement)](https://doi.org/10.1158/1538-7445.AM2026-2532)
 - **Korean BioChip Society 2026** — "AI Integrated SERS Biosensor Platform for Non-invasive Multi-Cancer Detection via Label-free Urinary Metabolite Analysis" · C. Eum, E. H. Koh, G. Ryu, **I. Yoon**, H. Choi, E. B. Lee, J. Kim
 
-[![AACR-KCA Joint Conference 2026 poster: Urine-Based Multicancer Detection Using an AI-Integrated Label-Free SERS Biosensor](/assets/images/aacr-kca-2026-poster-thumb.jpg){: width="320"}](/assets/images/aacr-kca-2026-poster.jpg)  
-*AACR-KCA Joint Conference 2026 poster. Click to view full size.*
+[![AACR-KCA Joint Conference 2026 poster](/assets/images/aacr-kca-2026-poster-thumb.jpg){: width="200"}](/assets/images/aacr-kca-2026-poster.jpg "AACR-KCA Joint Conference 2026")
+[![Korean Cancer Association 2026 poster](/assets/images/kca-2026-poster-thumb.jpg){: width="200"}](/assets/images/kca-2026-poster.jpg "Korean Cancer Association 2026")
+[![Korean BioChip Society 2026 poster](/assets/images/biochip-2026-poster-thumb.jpg){: width="200"}](/assets/images/biochip-2026-poster.jpg "Korean BioChip Society 2026")
+[![AACR Annual Meeting 2026 poster](/assets/images/aacr-2026-poster-thumb.jpg){: width="340"}](/assets/images/aacr-2026-poster.jpg "AACR Annual Meeting 2026")  
+*Posters, left to right: AACR-KCA Joint Conference, Korean Cancer Association, Korean BioChip Society, AACR Annual Meeting. Click any poster to view full size.*
 
 ## Other Contributions
 
