@@ -44,7 +44,7 @@ Urine SERS-based multi-cancer detection: data platform, models, validation, and 
 
 **Research output**
 - Co-inventor on a pending patent application (AI-based cancer diagnosis): restructured the invention portfolio, drafted embodiments, reviewed claims
-- Posters at AACR 2026, AACR Korea Night, IASGO, BioChip, Korean Cancer Association (Best Poster Award), AACR-KCA Joint Conference 2026
+- Co-author on posters at AACR Annual Meeting 2026, AACR-KCA Joint Conference 2026, Korean Cancer Association (Best Poster Award) and Korean BioChip Society; analysis and figures for IASGO 2026; research presentation at AACR Korea Night 2026
 - Clinical data analysis for a manuscript with a university lab
 
 ### National Cancer Center (Korea) — Researcher / Data Scientist
