@@ -33,6 +33,7 @@ Early internal tests looked excellent. Before trusting them I asked what the mod
 - Combining spectra with age, sex, BMI and tumor markers (PSA for prostate, CA19-9 for pancreatic) clearly improves on spectra alone
 - Under stricter splits, performance is well below what I reported early in the project on an easier split. The stricter numbers are the ones I trust.
 - Posters: AACR 2026, Korean Cancer Association 2026 (Best Poster Award); see [Publications](/publications/)
+- Patents: co-inventor on 9 Korean patent applications filed Oct–Dec 2026 on this system's methods, from spectral quality control and measurement-noise estimation to cancer-risk estimation, interpretation reports and recurrence monitoring; examination requested, not yet published
 
 ## Representation Learning
 
