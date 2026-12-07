@@ -7,6 +7,10 @@ toc_sticky: true
 
 Data & AI engineer in biomedical AI. Multi-site clinical data platforms, spectral ML with rigorous validation, and medical device software.
 
+## Education
+
+**University of Toronto** — H.B.Sc., Statistics Specialist · *2016 – 2021*
+
 ## Experience
 
 ### SOLUM Healthcare — AI Engineer (R&BD)
@@ -67,14 +71,6 @@ Urine SERS-based multi-cancer detection: data platform, models, validation, and 
 - **NAVER Connect boostcamp** — teaching assistant, customer churn prediction projects (2024.01 – 2024.02)
 - **Seoul AI Hub** — operations manager, AI/SW education program with 10+ projects (2023.12 – 2024.02)
 
-## Education
-
-**University of Toronto** — H.B.Sc., Statistics Specialist · *2016 – 2021*
-
-**POSCO AI·Big Data Academy / POSTECH** — AIoT, algorithms, ML/DL, computer vision, NLP · *2024.04 – 2024.07*
-
-**Korea Biomedical Industry Association** — clinical statistics for in-vitro diagnostic devices · *2026.05*
-
 ## Technical Skills
 
 | Category | Skills |
@@ -93,5 +89,10 @@ Urine SERS-based multi-cancer detection: data platform, models, validation, and 
 - Project Award, POSCO AI·Big Data Academy (2024.07)
 - Grand Prize, Seoul Big Data Campus Competition (2023.11)
 - SQLD (2024.09) · Big Data Analysis Engineer (2023.12) · ADsP (2023.12)
+
+## Extracurricular
+
+- **POSCO AI·Big Data Academy / POSTECH** — AIoT, algorithms, ML/DL, computer vision, NLP · *2024.04 – 2024.07*
+- **Korea Biomedical Industry Association** — clinical statistics for in-vitro diagnostic devices · *2026.05*
 
 See [Publications](/publications/) for posters, patent applications, and press.
