@@ -30,6 +30,8 @@ Data analysis, figures, and presentation for SOLUM Healthcare SERS-AI work:
 - **IASGO 2026** — poster analysis and figures
 - **AACR Korea Night 2026** — research presentation
 
+  ![Insu Yoon giving a research presentation at AACR Korea Night 2026](/assets/images/aacr-korea-night-2026.jpg){: width="300"}
+
 ## Patent Applications
 
 - AI-based cancer diagnosis method — co-inventor · filed 2026, pending (SOLUM Healthcare). Details will be added once the application is published.
